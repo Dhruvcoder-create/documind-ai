@@ -1,0 +1,12 @@
+{
+  "name": "documind-ai",
+  "version": "1.0.0",
+  "description": "DocuMind AI - AI-powered Document Intelligence and Study Assistant",
+  "scripts": {
+    "install:frontend": "npm install --prefix frontend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
